@@ -1,8 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="Reading time badge opens a player that reads the article and highlights words"></td></tr></table>
+
 # Read Aloud — Reading Time + TTS Chrome Extension
 
 A free, no-account Chrome extension that shows estimated reading time on any article and reads it aloud using your browser's built-in text-to-speech.
-
-![Reading time badge opens a player that reads the article and highlights words](docs/demo.gif)
 
 ## Features
 
